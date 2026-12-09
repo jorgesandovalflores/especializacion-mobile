@@ -14,7 +14,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.example.common.model.Product
 
-// Componente centralizado (ver diseño en design-m02-c01.pen): la misma card
+// Componente centralizado (ver diseño en design-m02-c01.cvpn): la misma card
 // se usa en MVC, MVP y MVVM (ver ProductListContent.kt), así las tres
 // arquitecturas se ven idénticas y solo cambia cómo llega el estado hasta aquí.
 // Card blanca con elevación ligera sobre el fondo gris de ProductListBackground.

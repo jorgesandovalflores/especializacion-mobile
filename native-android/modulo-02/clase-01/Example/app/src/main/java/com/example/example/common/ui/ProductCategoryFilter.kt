@@ -19,7 +19,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 
-// Fila de chips de categoría (ver "Category Filter" en design-m02-c01.pen):
+// Fila de chips de categoría (ver "Category Filter" en design-m02-c01.cvpn):
 // el chip seleccionado usa el mismo color de acento que el eyebrow de
 // ProductListHeader; el resto usa la superficie blanca con borde, como
 // ProductCard. Componente puramente visual: no sabe de dónde vienen las

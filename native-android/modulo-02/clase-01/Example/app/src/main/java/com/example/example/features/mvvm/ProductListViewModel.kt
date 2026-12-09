@@ -22,7 +22,7 @@ import kotlinx.coroutines.launch
 //  - StateFlow (ui)          -> moderno; ProductListScreenMVVM.kt lo consume con collectAsStateWithLifecycle().
 //  - LiveData (lastUpdatedAt) -> legacy, lifecycle-aware por sí mismo; se observaría con observeAsState()
 //    igual que ui, pero se deja sin enlazar a la UI para que la pantalla se mantenga
-//    igual al diseño (design-m02-c01.pen) — enlazarlo es un ejercicio propuesto en README.md.
+//    igual al diseño (design-m02-c01.cvpn) — enlazarlo es un ejercicio propuesto en README.md.
 class ProductListViewModel(
     private val repository: ProductRepository = LoggingProductRepository(ProductRemoteRepository()),
     private val savedStateHandle: SavedStateHandle = SavedStateHandle()

@@ -21,7 +21,7 @@ data class ProductListUiState(
 
 // Un chip del filtro: "value" es la categoría cruda de fakestoreapi.com
 // (null representa "Todos", sin filtro); "label" es el texto ya traducido
-// para mostrar (ver design-m02-c01.pen).
+// para mostrar (ver design-m02-c01.cvpn).
 data class CategoryFilter(
     val value: String?,
     val label: String

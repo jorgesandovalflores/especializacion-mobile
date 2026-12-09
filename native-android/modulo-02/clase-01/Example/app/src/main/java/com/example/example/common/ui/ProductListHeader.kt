@@ -13,7 +13,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-// Header de la pantalla (ver design-m02-c01.pen): eyebrow + título + subtítulo,
+// Header de la pantalla (ver design-m02-c01.cvpn): eyebrow + título + subtítulo,
 // compartido por MVC, MVP y MVVM, arriba de ProductListContent.
 @Composable
 fun ProductListHeader(

@@ -18,7 +18,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.example.common.model.Product
 
-// Fondo gris de la pantalla (ver design-m02-c01.pen), compartido por los 3
+// Fondo gris de la pantalla (ver design-m02-c01.cvpn), compartido por los 3
 // Scaffold de MVC/MVP/MVVM para que los ProductCard blancos resalten sobre él.
 val ProductListBackground = Color(0xFFF7F7F7L)
 

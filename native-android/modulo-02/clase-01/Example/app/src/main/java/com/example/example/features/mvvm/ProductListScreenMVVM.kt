@@ -16,13 +16,13 @@ import com.example.example.common.ui.ProductListHeader
 
 // View (Compose) en MVVM: observa el StateFlow del ViewModel y delega el
 // renderizado en ProductListContent, compartido con MVC y MVP. El filtro de
-// categoría (ProductCategoryFilter, ver design-m02-c01.pen) es exclusivo de
+// categoría (ProductCategoryFilter, ver design-m02-c01.cvpn) es exclusivo de
 // esta pantalla: la View solo lee ui.categories/ui.selectedCategory y traduce
 // los taps en el comando vm.filterByCategory(...), todo el estado derivado
 // (ui.products ya filtrado) vive en ProductListUiState. El ViewModel también
 // expone LiveData y persiste estado en SavedStateHandle (ver
 // ProductListViewModel.kt y viewmodel-flow-state-livedata.md); esta pantalla
-// solo consume el StateFlow para mantenerse igual al diseño (design-m02-c01.pen).
+// solo consume el StateFlow para mantenerse igual al diseño (design-m02-c01.cvpn).
 @Composable
 fun ProductListScreenMVVM(
     vm: ProductListViewModel = viewModel(factory = ProductListViewModel.Factory)
