@@ -4,7 +4,7 @@ Pantalla Home de un dashboard financiero (saludo del usuario, gráfico de activi
 
 ## Diseño
 
-La interfaz fue diseñada en **[Pencil](https://pencil.dev)** a partir del archivo `masterclass/design/home.pen`. La implementación replica fielmente esa referencia: paleta de colores pastel, tipografía, espaciado, tarjetas redondeadas, gráfico de barras y navegación inferior. Comparte el mismo diseño visual que las demos MVC, MVP y MVVM para poder comparar arquitecturas lado a lado.
+La interfaz fue diseñada a partir del archivo `masterclass/design/home.cvpn` (canvappen). La implementación replica fielmente esa referencia: paleta de colores pastel, tipografía, espaciado, tarjetas redondeadas, gráfico de barras y navegación inferior. Comparte el mismo diseño visual que las demos MVC, MVP y MVVM para poder comparar arquitecturas lado a lado.
 
 ## Arquitectura: TCA (flujo unidireccional)
 

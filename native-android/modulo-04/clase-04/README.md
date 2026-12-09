@@ -86,7 +86,7 @@ Firebase.auth.signInWithCredential(GoogleAuthProvider.getCredential(idToken, nul
 | [`infra-app-taxi`](./infra-app-taxi)                 | MySQL 9.7, Redis 8.10 y la API con Docker Compose                             | [README](./infra-app-taxi/README.md)   |
 | [`backend-app-taxi`](./backend-app-taxi)             | API NestJS 12 + **`GET /passenger/me`, `POST /passenger/storage-token`, `PUT /passenger/photo`** y `firebase/storage.rules` | [README](./backend-app-taxi/README.md) |
 | [`android-app-taxi`](./android-app-taxi)             | App de la clase anterior + **pantalla «Mi perfil» con subida de foto**       | [README](./android-app-taxi/README.md) |
-| [`design-m04-c04.pen`](./design-m04-c04.pen)         | Diseño con la sección **«10 · Foto de perfil»**                              | —                                      |
+| [`design-m04-c04.cvpn`](./design-m04-c04.cvpn)         | Diseño con la sección **«10 · Foto de perfil»**                              | —                                      |
 | [`diagrama-storage.html`](./diagrama-storage.html)   | **Diagrama interactivo**: ábrelo en el navegador y avanza paso a paso        | —                                      |
 
 Los tres proyectos parten de los del **módulo 4 · clase 03**.

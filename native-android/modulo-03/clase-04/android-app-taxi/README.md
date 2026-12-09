@@ -503,7 +503,7 @@ Los fakes están junto a cada feature: `features/signin/FakeAuth.kt` (`FakeAuthR
 
 ### Ícono launcher
 
-La app usa un **adaptive icon** vectorial (`minSdk 29`, siempre `mipmap-anydpi`): `res/mipmap-anydpi/ic_launcher.xml` y `ic_launcher_round.xml` combinan `res/values/ic_launcher_background.xml` (`#FFFFFF`) y `res/drawable/ic_launcher_foreground.xml` (letrero «TAXI», lienzo de 108 dp). En `design-m03-c04.pen`, sección **«Launcher icon»**, hay dos filas (cuadrada y circular) con Background y Foreground exportables y un preview de ambos.
+La app usa un **adaptive icon** vectorial (`minSdk 29`, siempre `mipmap-anydpi`): `res/mipmap-anydpi/ic_launcher.xml` y `ic_launcher_round.xml` combinan `res/values/ic_launcher_background.xml` (`#FFFFFF`) y `res/drawable/ic_launcher_foreground.xml` (letrero «TAXI», lienzo de 108 dp). En `design-m03-c04.cvpn`, sección **«Launcher icon»**, hay dos filas (cuadrada y circular) con Background y Foreground exportables y un preview de ambos.
 
 Para actualizarlo: exporta el **Foreground** en PNG con escala 4 (432 × 432 px) y en Android Studio usa *New → Image Asset → Launcher Icons (Adaptive and Legacy)* con ese PNG como **Foreground Layer** y el color del Background como **Background Layer**. Después desinstala la app del emulador (el launcher cachea el ícono).
 

@@ -46,12 +46,12 @@ com/example/android/
 
 Proceso seguido para construir esta demo (Splash → Travel, consumiendo `GET /` del backend NestJS). Para el detalle de conceptos de Hilt, ver el [README de la clase](../README.md).
 
-### 1. Revisar el diseño (`../design-m02-c02.pen`)
+### 1. Revisar el diseño (`../design-m02-c02.cvpn`)
 
-Antes de codear se revisa el mockup en Pencil: pantalla de carga (Splash) y el listado de viajes pendientes (Travel).
+Antes de codear se revisa el mockup en canvappen: pantalla de carga (Splash) y el listado de viajes pendientes (Travel).
 
 ```
-design-m02-c02.pen
+design-m02-c02.cvpn
         │
         ▼
 Splash (spinner) · Travel (TopAppBar + TripList)

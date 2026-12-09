@@ -61,7 +61,7 @@ Y desde Android 12 el usuario elige **Precisa** o **Aproximada** en el diálogo 
 | [`infra-app-taxi`](./infra-app-taxi)          | MySQL 9.7, Redis 8.10 y la API con Docker Compose                                | [README](./infra-app-taxi/README.md)   |
 | [`backend-app-taxi`](./backend-app-taxi)      | API NestJS 12: OTP, menú, registro y refresh                                     | [README](./backend-app-taxi/README.md) |
 | [`android-app-taxi`](./android-app-taxi)      | App Android: lo de la clase anterior + **Home con mapa, permisos y GPS**         | [README](./android-app-taxi/README.md) |
-| [`design-m04-c01.pen`](./design-m04-c01.pen)  | Diseño del proyecto con la sección **«7 · Mapa y ubicación (GPS)»**              | —                                      |
+| [`design-m04-c01.cvpn`](./design-m04-c01.cvpn)  | Diseño del proyecto con la sección **«7 · Mapa y ubicación (GPS)»**              | —                                      |
 
 Los tres proyectos parten de los del **módulo 3 · clase 04**. Backend e infra no cambian: todo ocurre en `features/home` de la app.
 

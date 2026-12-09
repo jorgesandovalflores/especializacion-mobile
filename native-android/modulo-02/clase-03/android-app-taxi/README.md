@@ -57,7 +57,7 @@ Los recursos de cada feature viven junto a su pantalla (`features/<feature>/pres
 - **Splash**: pantalla de carga 1.5 s → navega a **SignIn**.
 - **SignIn**: el usuario ingresa su teléfono (9 dígitos, prefijo `+51` visual) → `POST passenger/login` → los tokens se guardan en `SessionStore`.
 
-**Estados de SignIn** (`SignInState`), diseñados en [`design-m02-c03.pen`](../design-m02-c03.pen):
+**Estados de SignIn** (`SignInState`), diseñados en [`design-m02-c03.cvpn`](../design-m02-c03.cvpn):
 
 | Estado | Qué ve el usuario |
 |---|---|

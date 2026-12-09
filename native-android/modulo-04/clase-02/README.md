@@ -56,7 +56,7 @@ Para el taxi la respuesta es clara: el pasajero espera que su ubicación se siga
 | [`infra-app-taxi`](./infra-app-taxi)                       | MySQL 9.7, Redis 8.10 y la API con Docker Compose                          | [README](./infra-app-taxi/README.md)   |
 | [`backend-app-taxi`](./backend-app-taxi)                   | API NestJS 12: OTP, menú, registro y refresh                               | [README](./backend-app-taxi/README.md) |
 | [`android-app-taxi`](./android-app-taxi)                   | App Android: lo de la clase anterior + **servicio de ubicación en segundo plano** | [README](./android-app-taxi/README.md) |
-| [`design-m04-c02.pen`](./design-m04-c02.pen)               | Diseño con la sección **«8 · Ubicación en segundo plano»**                 | —                                      |
+| [`design-m04-c02.cvpn`](./design-m04-c02.cvpn)               | Diseño con la sección **«8 · Ubicación en segundo plano»**                 | —                                      |
 | [`diagrama-servicio-ubicacion.html`](./diagrama-servicio-ubicacion.html) | **Diagrama interactivo**: ábrelo en el navegador y avanza paso a paso | —                                      |
 
 Los tres proyectos parten de los del **módulo 4 · clase 01**. Backend e infra no cambian.

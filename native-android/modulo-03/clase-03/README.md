@@ -94,7 +94,7 @@ Uno corto y uno largo: si alguien roba el access token, le sirve pocos minutos; 
 | [`infra-app-taxi`](./infra-app-taxi)          | MySQL 9.7, Redis 8.10 y la API con Docker Compose                  | [README](./infra-app-taxi/README.md)   |
 | [`backend-app-taxi`](./backend-app-taxi)      | API NestJS 12: OTP, menú, registro y **`POST /auth/refresh`**      | [README](./backend-app-taxi/README.md) |
 | [`android-app-taxi`](./android-app-taxi)      | App Android: se agrega la capa de red completa (interceptores + `Authenticator`) | [README](./android-app-taxi/README.md) |
-| [`design-m03-c03.pen`](./design-m03-c03.pen)  | Diseño del proyecto: se agrega la sección «6 · Sesión (refresh token)» | —                                  |
+| [`design-m03-c03.cvpn`](./design-m03-c03.cvpn)  | Diseño del proyecto: se agrega la sección «6 · Sesión (refresh token)» | —                                  |
 
 Los tres proyectos parten **tal cual** de la clase 02. Esta clase solo agrega la renovación de sesión y completa el manejo de errores.
 
@@ -570,7 +570,7 @@ Sin cambios en los archivos Compose. Si ya tienes el stack de la clase 02, recon
 
 ### Diseño
 
-`design-m03-c03.pen` contiene el diseño completo del proyecto (inicio de sesión, Splash y Home, menú, registro e ícono) más la sección **«6 · Sesión (refresh token)»** con tres estados: renovando, renovada y expirada.
+`design-m03-c03.cvpn` contiene el diseño completo del proyecto (inicio de sesión, Splash y Home, menú, registro e ícono) más la sección **«6 · Sesión (refresh token)»** con tres estados: renovando, renovada y expirada.
 
 ---
 

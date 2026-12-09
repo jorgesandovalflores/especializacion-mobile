@@ -99,7 +99,7 @@ El **menú** es el caso más completo: combina un dato local que cambia solo (Ro
 | [`infra-app-taxi`](./infra-app-taxi)          | MySQL 9.7, Redis 8.10 y la API con Docker Compose                  | [README](./infra-app-taxi/README.md)   |
 | [`backend-app-taxi`](./backend-app-taxi)      | API NestJS 12: OTP, menú, registro y refresh                       | [README](./backend-app-taxi/README.md) |
 | [`android-app-taxi`](./android-app-taxi)      | App Android: inicio de sesión, registro, menú con Room y sesión que se renueva | [README](./android-app-taxi/README.md) |
-| [`design-m03-c04.pen`](./design-m03-c04.pen)  | Diseño del proyecto: se agrega la sección «7 · UI reactiva (estado → pantalla)» | —                         |
+| [`design-m03-c04.cvpn`](./design-m03-c04.cvpn)  | Diseño del proyecto: se agrega la sección «7 · UI reactiva (estado → pantalla)» | —                         |
 
 Los tres proyectos son **los mismos de la clase 03**, sin cambios de código. Si ya tienes el stack levantado, no necesitas reconstruir nada.
 
@@ -602,7 +602,7 @@ Sin cambios. Son los mismos de la clase 03: mismas rutas, mismas migraciones, mi
 
 ### Diseño
 
-`design-m03-c04.pen` contiene el diseño completo del proyecto (secciones 1 a 6, iguales a la clase 03) más la sección **«7 · UI reactiva (estado → pantalla)»**. No tiene pantallas nuevas: muestra las del menú y de «Generar OTP» rotuladas con el estado que las produce y el composable que se dibuja.
+`design-m03-c04.cvpn` contiene el diseño completo del proyecto (secciones 1 a 6, iguales a la clase 03) más la sección **«7 · UI reactiva (estado → pantalla)»**. No tiene pantallas nuevas: muestra las del menú y de «Generar OTP» rotuladas con el estado que las produce y el composable que se dibuja.
 
 ---
 

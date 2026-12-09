@@ -57,7 +57,7 @@ FCM manda dos tipos de mensajes:
 | [`infra-app-taxi`](./infra-app-taxi)             | MySQL 9.7, Redis 8.10 y la API con Docker Compose (+ variables de Firebase)      | [README](./infra-app-taxi/README.md)   |
 | [`backend-app-taxi`](./backend-app-taxi)         | API NestJS 12 + **`PUT /passenger/device`** y **envío de push con `firebase-admin`** | [README](./backend-app-taxi/README.md) |
 | [`android-app-taxi`](./android-app-taxi)         | App de la clase anterior + **notificaciones push con FCM**                      | [README](./android-app-taxi/README.md) |
-| [`design-m04-c03.pen`](./design-m04-c03.pen)     | Diseño con la sección **«9 · Notificaciones push»**                             | —                                      |
+| [`design-m04-c03.cvpn`](./design-m04-c03.cvpn)     | Diseño con la sección **«9 · Notificaciones push»**                             | —                                      |
 | [`diagrama-push.html`](./diagrama-push.html)     | **Diagrama interactivo**: ábrelo en el navegador y avanza paso a paso           | —                                      |
 
 Los tres proyectos parten de los del **módulo 4 · clase 02**.

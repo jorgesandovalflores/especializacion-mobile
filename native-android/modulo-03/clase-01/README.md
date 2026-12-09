@@ -81,7 +81,7 @@ La idea central de la clase está en la animación:
 | [`infra-app-taxi`](./infra-app-taxi)          | MySQL 9.7, Redis 8.10 y la API con Docker Compose         | [README](./infra-app-taxi/README.md)   |
 | [`backend-app-taxi`](./backend-app-taxi)      | API NestJS 12: OTP + `GET /menu/active/:application`      | [README](./backend-app-taxi/README.md) |
 | [`android-app-taxi`](./android-app-taxi)      | App Android (Compose + Hilt + Retrofit + **Room**)        | [README](./android-app-taxi/README.md) |
-| [`design-m03-c01.pen`](./design-m03-c01.pen)  | Diseño: se agrega la sección «4 · Menú (Room)» y el botón de menú en Home | —                      |
+| [`design-m03-c01.cvpn`](./design-m03-c01.cvpn)  | Diseño: se agrega la sección «4 · Menú (Room)» y el botón de menú en Home | —                      |
 
 Los tres proyectos parten **tal cual** del módulo 2 · clase 04 (inicio de sesión con OTP). Esta clase solo agrega el menú.
 
@@ -521,7 +521,7 @@ Si ya tienes el stack de la clase anterior, **no lo borres**: al levantar la API
 
 ### Diseño
 
-`design-m03-c01.pen` es el diseño de la clase anterior más: el botón de menú en Home y la sección **«4 · Menú (Room)»** con sus cinco estados.
+`design-m03-c01.cvpn` es el diseño de la clase anterior más: el botón de menú en Home y la sección **«4 · Menú (Room)»** con sus cinco estados.
 
 ---
 

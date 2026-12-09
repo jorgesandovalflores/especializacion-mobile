@@ -84,7 +84,7 @@ Un pasajero nuevo valida su OTP y llega al **registro**: paso 1 (nombres y apell
 | [`infra-app-taxi`](./infra-app-taxi)          | MySQL 9.7, Redis 8.10 y la API con Docker Compose             | [README](./infra-app-taxi/README.md)   |
 | [`backend-app-taxi`](./backend-app-taxi)      | API NestJS 12: OTP, menú y **`PUT /passenger/signup`**        | [README](./backend-app-taxi/README.md) |
 | [`android-app-taxi`](./android-app-taxi)      | App Android (Compose + Hilt + Retrofit + Room + **SharedPreferences**) | [README](./android-app-taxi/README.md) |
-| [`design-m03-c02.pen`](./design-m03-c02.pen)  | Diseño: se agrega la sección «5 · Registro (SharedPreferences)» | —                                    |
+| [`design-m03-c02.cvpn`](./design-m03-c02.cvpn)  | Diseño: se agrega la sección «5 · Registro (SharedPreferences)» | —                                    |
 
 Los tres proyectos parten **tal cual** de la clase 01 (OTP + menú con Room). Esta clase solo agrega el registro.
 
@@ -666,7 +666,7 @@ Sin cambios respecto a la clase 01. Si ya tienes ese stack, reconstruye solo la 
 
 ### Diseño
 
-`design-m03-c02.pen` es el diseño de la clase 01 más la sección **«5 · Registro (SharedPreferences)»** con cinco estados.
+`design-m03-c02.cvpn` es el diseño de la clase 01 más la sección **«5 · Registro (SharedPreferences)»** con cinco estados.
 
 ---
 

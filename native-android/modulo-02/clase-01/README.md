@@ -197,7 +197,7 @@ val ui: StateFlow<ProductListUiState> = _ui         // se consume en ProductList
 val lastUpdatedAt: LiveData<Long?> = _lastUpdatedAt // expuesto, sin enlazar a la UI (ver Ejercicios)
 ```
 
-`ProductListScreenMVVM.kt` solo consume `ui` (con `collectAsStateWithLifecycle()`), para que la pantalla se mantenga igual al diseño (`design-m02-c01.pen`) y a MVC/MVP. Enlazar `lastUpdatedAt` con `observeAsState()` queda como ejercicio propuesto.
+`ProductListScreenMVVM.kt` solo consume `ui` (con `collectAsStateWithLifecycle()`), para que la pantalla se mantenga igual al diseño (`design-m02-c01.cvpn`) y a MVC/MVP. Enlazar `lastUpdatedAt` con `observeAsState()` queda como ejercicio propuesto.
 
 El ejemplo real de `State` (local, efímero, fuera del ViewModel) vive en MVP: `ProductListScreenMVP.kt` guarda `isLoading`/`error`/`products` con `remember { mutableStateOf(...) }`, sin que el Presenter conozca esa representación.
 

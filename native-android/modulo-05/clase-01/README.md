@@ -81,7 +81,7 @@ Las duraciones viven en un solo lugar: [`commons/presentation/Motion.kt`](androi
 | [`infra-app-taxi`](./infra-app-taxi)                         | MySQL 9.7, Redis 8.10 y la API con Docker Compose (sin cambios)           | [README](./infra-app-taxi/README.md)   |
 | [`backend-app-taxi`](./backend-app-taxi)                     | API NestJS 12 (sin cambios)                                               | [README](./backend-app-taxi/README.md) |
 | [`android-app-taxi`](./android-app-taxi)                     | App de la clase anterior + **animaciones en todas las features**          | [README](./android-app-taxi/README.md) |
-| [`design-m05-c01.pen`](./design-m05-c01.pen)                 | Diseño de las pantallas que se animan                                     | —                                      |
+| [`design-m05-c01.cvpn`](./design-m05-c01.cvpn)                 | Diseño de las pantallas que se animan                                     | —                                      |
 | [`diagrama-estado-a-frame.html`](./diagrama-estado-a-frame.html) | **Diagrama interactivo**: cómo un estado se vuelve animación          | —                                      |
 | [`diagrama-animaciones-app.html`](./diagrama-animaciones-app.html) | **Diagrama interactivo**: las 8 animaciones de la app con su código | —                                      |
 
