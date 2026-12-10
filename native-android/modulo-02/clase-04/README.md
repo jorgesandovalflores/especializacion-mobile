@@ -64,7 +64,7 @@
 | [`infra-app-taxi`](./infra-app-taxi)          | MySQL 9.7, Redis 8.10 y la API con Docker Compose               | [README](./infra-app-taxi/README.md)         |
 | [`backend-app-taxi`](./backend-app-taxi)      | API NestJS 12: `POST /auth/otp-generate` y `POST /auth/otp-validate` | [README](./backend-app-taxi/README.md)  |
 | [`android-app-taxi`](./android-app-taxi)      | App Android (Compose + Hilt + Retrofit)                         | [README](./android-app-taxi/README.md)       |
-| [`design-m02-c04.cvpn`](./design-m02-c04.cvpn)  | Diseño de pantallas, estados y launcher icon exportable (canvappen) | —                                            |
+| [`design-m02-c04.cvpn`](./design-m02-c04.cvpn)  | Diseño de pantallas, estados y launcher icon exportable; se abre con [canvapp](https://canvapp.identity.pe) o la extensión de VS Code `canvapp.canvapp` | —                                            |
 
 ### Diagrama de despliegue
 

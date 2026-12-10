@@ -48,7 +48,7 @@ Proceso seguido para construir esta demo (Splash → Travel, consumiendo `GET /`
 
 ### 1. Revisar el diseño (`../design-m02-c02.cvpn`)
 
-Antes de codear se revisa el mockup en canvappen: pantalla de carga (Splash) y el listado de viajes pendientes (Travel).
+Antes de codear se revisa el mockup (se abre con la app [canvapp](https://canvapp.identity.pe) o, sin instalarla, en VS Code con la extensión `canvapp.canvapp`): pantalla de carga (Splash) y el listado de viajes pendientes (Travel).
 
 ```
 design-m02-c02.cvpn

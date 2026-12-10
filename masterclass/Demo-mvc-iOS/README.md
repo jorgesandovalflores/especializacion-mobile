@@ -4,7 +4,7 @@ Pantalla Home de un dashboard financiero (saludo del usuario, gráfico de activi
 
 ## Diseño
 
-La interfaz fue diseñada a partir del archivo `masterclass/design/home.cvpn` (canvappen). La implementación replica fielmente esa referencia: paleta de colores pastel, tipografía, espaciado, tarjetas redondeadas, gráfico de barras y navegación inferior.
+La interfaz fue diseñada a partir del archivo `masterclass/design/home.cvpn` (se abre con la app [canvapp](https://canvapp.identity.pe) o, sin instalarla, en VS Code con la extensión `canvapp.canvapp`). La implementación replica fielmente esa referencia: paleta de colores pastel, tipografía, espaciado, tarjetas redondeadas, gráfico de barras y navegación inferior.
 
 ## Arquitectura: MVC
 

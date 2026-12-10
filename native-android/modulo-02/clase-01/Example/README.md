@@ -6,7 +6,7 @@ Proceso seguido para construir esta demo (listado de productos consumido por MVC
 
 ## 1. Revisar el diseño (`design-m02-c01.cvpn`)
 
-Antes de codear se revisa el mockup en canvappen para identificar pantallas, componentes (header, card, filtro) y estados (carga/error).
+Antes de codear se revisa el mockup (se abre con la app [canvapp](https://canvapp.identity.pe) o, sin instalarla, en VS Code con la extensión `canvapp.canvapp`) para identificar pantallas, componentes (header, card, filtro) y estados (carga/error).
 
 ```
 design-m02-c01.cvpn
